@@ -20,9 +20,9 @@ const SkillTag = ({ children }: { children: React.ReactNode }) => (
       {/* Banner */}
       <div className="p-4 md:p-0 rounded-[10px] md:rounded-none bg-accent/6 md:bg-transparent border border-accent/10 md:border-0 
       space-y-1 md:space-y-2 md:text-left">
-        <p className="text-text text-lg font-medium">
+          <p className="text-text text-lg font-medium">
           Accepting work offers via my{' '}
-          <a href="shegeo170@gmail.com" className="text-accent font-bold hover:text-highlight 
+          <a href="mailto:khanh.ltn7@gmail.com" className="text-accent font-bold hover:text-highlight 
           transition-colors underline decoration-accent/30">
             work email!
           </a>
